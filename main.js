@@ -7,5 +7,5 @@ function ujPokemon(){
     ujPokemon = ujPokemon.trim();
     ujPokemon = ujPokemon.replaceAll(' ','+');
 
-    const UrL = 
+    const UrL = `https://pokeapi.co/api/v2/pokemon/${ujPokemon}`
 }
