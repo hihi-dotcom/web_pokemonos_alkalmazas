@@ -17,7 +17,7 @@
         width: 400px;
     }
 
-    .kereses{
+    #kereses{
        text-align: center;
         margin-bottom: 15px;
        
@@ -28,18 +28,40 @@
         background-color: rgb(0, 183, 255);
         color: rgb(0, 0, 0);
     }
-
+    
+    #abilities{
+        display: flex;
+        gap: 10px;
+    }
+    .error{
+        color: red;
+    }
 
 </style>
 <body>
     <div class="pokemonkartya">
 
 
-        <div class="kereses">
+        <div id="kereses">
             <input type="text" id="pokemoninput"/>
             <button id="pokemonkereses">Keress</button>
         </div>
-        
+        <img id="pokeimage"/> 
+        <div id="pokename">
+        </div>        
+        <div id="abilities">
+            <div id="attack">
+                <h3>Attack</h3>
+            </div>
+            <div id="defense">
+                <h3>Defense</h3>
+            </div>
+            <div id="speed">
+                <h3>Speed</h3>
+            </div>
+        </div>
+
+        <div id="error"></div>
     </div>
     <script src="main.js"></script>
 </body>
